@@ -6,6 +6,7 @@ import { SearchBar } from "@/components/search-bar";
 import { MemoInput } from "@/components/memo-input";
 import { MemoList } from "@/components/memo-list";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { InstallButton } from "@/components/install-button";
 
 export default function Home() {
   const [memos, setMemos] = useState<Memo[]>([]);
@@ -65,6 +66,7 @@ export default function Home() {
               <div className="text-sm text-muted-foreground hidden sm:block">
                 <span data-testid="memo-count">총 {memos.length}개의 메모</span>
               </div>
+              <InstallButton />
               <ThemeToggle />
             </div>
           </div>
